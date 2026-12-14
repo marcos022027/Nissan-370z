@@ -1,0 +1,183 @@
+.body {
+
+    margin: 0;
+    padding: 0;
+    background-color: #b0adad;
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, sans-serif;
+
+}
+
+.logo img {
+
+    width: 80px;
+    height: auto;
+    background-color: white;
+
+
+    border-radius: 8px;
+
+
+
+}
+
+
+.coche img {
+
+    width: 500px;
+    height: auto;
+}
+
+.fotos{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.fotos img {
+
+    
+   width: 400px;
+    height: 250px;
+    object-fit: cover;
+}
+
+nav {
+    background: none;
+    margin: 0;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 30px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+body {
+
+    background-color: rgb(164, 162, 162);
+}
+
+.cabecera {
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 2px 20px;
+    background-color: black;
+    height: 100px;
+    font-family: Verdana, Geneva, sans-serif;
+
+
+}
+
+
+
+h1 {
+    margin: 20px;
+}
+
+p {
+    margin: 20px;
+}
+
+h2 {
+    margin: 20px;
+}
+
+h4 {
+    margin: 20px;
+}
+
+li {
+    margin: 20px;
+}
+
+ol {
+    margin: 20px;
+}
+
+ul {
+    margin: 20px;
+}
+
+.Articulo {
+
+    background-color: #fff8e7;
+    color: #3d2c1e;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    line-height: 1.6;
+    width: 80%;
+    margin: 30px auto;
+    padding: 20px 30px;
+    border: 3px solid #e09f3e;
+    border-radius: 10px;
+}
+
+.versiones {
+    background-color: #d8f3dc;
+    color: #1b4332;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    width: 80%;
+    margin: 30px auto;
+    padding: 20px 30px;
+    border-radius: 10px;
+}
+
+.videos{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+
+.video video{
+    width: 700px;
+    height: auto;
+    
+    
+}
+
+
+.foto-2{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.foto-2 img{
+    width: 400px;
+    height: 250px;
+    object-fit: cover;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.footer h2{
+
+    color: white;
+}
+
+.footer p{
+    color: white;
+}
